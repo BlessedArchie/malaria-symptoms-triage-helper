@@ -75,7 +75,7 @@ This tool is a triage-support prototype and does not diagnose malaria or any oth
 [The Model On Google CoLab](https://colab.research.google.com/drive/1wC6q3WZUyEN7lOuHKpPDQOHgsddf7jWe?usp=sharing)
 
 ##DEMO VIDEO
-[Watch the Demo Video]()
+[Watch the Demo Video](https://www.loom.com/share/2bb159a9bc59416dac421b196678746c)
 
 
 ## Tools Used
